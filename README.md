@@ -244,12 +244,12 @@ A high-level view of customer health and overall churn performance.
 
 **Dashboard Preview**
 
-_Add your Page 1 screenshot here._
 
-```md
+
+
 <img width="1377" height="762" alt="page1" src="https://github.com/user-attachments/assets/28c177b3-f465-48ea-bb4d-78ffc41a3e76" />
 
-```
+
 
 ### 02. Customer Churn Analysis
 
@@ -265,12 +265,12 @@ A deeper investigation into customer characteristics associated with churn.
 
 **Dashboard Preview**
 
-_Add your Page 2 screenshot here._
 
-```md
+
+
 <img width="1372" height="770" alt="page2" src="https://github.com/user-attachments/assets/4474c56c-9436-43a5-ba89-034ad7a84531" />
 
-```
+
 
 ### 03. Revenue at Risk & Financial Analysis
 
@@ -289,12 +289,12 @@ Evaluates the monthly charge exposure associated with churned customers.
 
 **Dashboard Preview**
 
-_Add your Page 3 screenshot here._
 
-```md
+
+
 <img width="1362" height="767" alt="page3" src="https://github.com/user-attachments/assets/bdd86906-c5d0-4597-b0b4-4ccdb3bd71e6" />
 
-```
+
 
 ---
 
